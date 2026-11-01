@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="./quality_restoration_20260807172502933.jpg" width="700">
+  >
 </p>
 
 # *𝓗𝓮𝓵𝓵𝓸, 𝓵𝓸𝓿𝓮... 💘*
